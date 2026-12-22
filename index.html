@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="UPT Universal Price Tracker - fiyat takibi uygulamasını keşfedin."
+    />
+    <title>UPT - Universal Price Tracker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <nav class="nav" aria-label="Ana navigasyon">
+        <a class="brand" href="#" aria-label="UPT ana sayfa">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M4 17.5V12m5 5.5V8m5 9.5V10m5 7.5V5" />
+            </svg>
+          </span>
+          <span>UPT</span>
+        </a>
+        <a
+          class="nav-link"
+          href="https://bozerahmet.gumroad.com/l/upt2"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Uygulamayı Aç
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 12h14m-5-5 5 5-5 5" />
+          </svg>
+        </a>
+      </nav>
+
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            Ürünlerinizin fiyatını takip edin
+          </div>
+          <h1>Universal<br />Price Tracker</h1>
+          <p class="subtitle">
+            Fiyat değişimlerini kolayca takip edin, fırsatları kaçırmayın
+            ve bütçenizi daha akıllı yönetin.
+          </p>
+          <div class="actions">
+            <a
+              class="primary-button"
+              href="https://bozerahmet.gumroad.com/l/upt2"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Uygulamayı İndir
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 4v12m-5-5 5 5 5-5M5 20h14" />
+              </svg>
+            </a>
+            <a
+              class="secondary-button"
+              href="https://bozerahmet.gumroad.com/l/upt2"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Daha Fazla Bilgi
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-label="UPT uygulama önizlemesi">
+          <div class="glow"></div>
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="price-card">
+            <div class="card-top">
+              <span class="card-label">Fiyat Takibi</span>
+              <span class="status">Aktif</span>
+            </div>
+            <div class="chart">
+              <svg viewBox="0 0 360 180" role="img" aria-label="Fiyat değişim grafiği">
+                <defs>
+                  <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#70b3ff" stop-opacity=".42" />
+                    <stop offset="100%" stop-color="#70b3ff" stop-opacity="0" />
+                  </linearGradient>
+                </defs>
+                <path
+                  class="grid-line"
+                  d="M0 40H360M0 90H360M0 140H360"
+                />
+                <path
+                  class="chart-area"
+                  d="M0 132 C35 122,50 132,78 112 C105 91,127 105,154 82 C182 58,209 74,234 52 C267 23,300 54,360 28 L360 180 L0 180 Z"
+                />
+                <path
+                  class="chart-line"
+                  d="M0 132 C35 122,50 132,78 112 C105 91,127 105,154 82 C182 58,209 74,234 52 C267 23,300 54,360 28"
+                />
+                <circle cx="360" cy="28" r="6" />
+              </svg>
+            </div>
+            <div class="card-footer">
+              <div>
+                <span>Güncel</span>
+                <strong>₺2.499</strong>
+              </div>
+              <div class="change">
+                <span>↓</span>
+                <strong>%12</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
